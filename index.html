@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Two Colony Stories · Forms of Search</title>
+    <meta
+      name="description"
+      content="Two narrated animated short films. A bee risks her last flight of the day. An ant loses the road she knows by heart."
+    />
+    <meta property="og:title" content="Two Colony Stories · Forms of Search" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://gokayfem.github.io/two-colony-stories/assets/ember.jpg"
+    />
+    <meta name="theme-color" content="#0a0b0c" />
+    <link rel="icon" href="assets/signet.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="films.css" />
+    <script src="films.js" defer></script>
+  </head>
+  <body>
+    <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="out" viewBox="0 0 20 20">
+        <path d="M4 16 16 4M5 4h11v11" stroke="currentColor" fill="none" stroke-width="1.6" />
+      </symbol>
+      <symbol id="go" viewBox="0 0 24 24">
+        <path
+          d="M6 4.6c0-.8.7-1.1 1.3-.8l13 7.5c.6.3.6 1.1 0 1.4l-13 7.5c-.6.3-1.3-.1-1.3-.8z"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <header>
+      <div class="mark"><img src="assets/signet.svg" alt="" />Forms of Search</div>
+      <nav>
+        <button id="about">About the films</button
+        ><a href="https://github.com/gokayfem/two-colony-stories" target="_blank" rel="noopener"
+          >GitHub <svg><use href="#out" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main aria-label="Two Colony Stories">
+      <article id="ember">
+        <div class="plate">
+          <video
+            aria-hidden="true"
+            muted
+            playsinline
+            disablepictureinpicture
+            preload="none"
+            poster="assets/ember.jpg"
+            data-src="assets/ember.mp4"
+          ></video>
+        </div>
+        <div class="copy">
+          <p class="method"><span>01</span>Artificial Bee Colony</p>
+          <h1>The Last Light</h1>
+          <p class="story">
+            The hive is nearly empty. With daylight slipping away, Ember leaves the flower she knows by
+            heart.
+          </p>
+          <div class="controls">
+            <button class="play" aria-label="Play The Last Light">
+              <b
+                ><svg><use href="#go" /></svg
+              ></b>
+              Play film <time datetime="PT3M">03:00</time>
+            </button>
+            <a class="live" href="live/ember.html" aria-label="Watch The Last Light as real-time WebGL"
+              >Live WebGL <svg><use href="#out" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+      <article id="flint">
+        <div class="plate">
+          <video
+            aria-hidden="true"
+            muted
+            playsinline
+            disablepictureinpicture
+            preload="none"
+            poster="assets/flint.jpg"
+            data-src="assets/flint.mp4"
+          ></video>
+        </div>
+        <div class="copy">
+          <p class="method"><span>02</span>Ant Colony Optimization</p>
+          <h1>A Road Made of Memory</h1>
+          <p class="story">
+            After a storm, Flint can still smell the road. But a fallen branch lies where the path
+            should be.
+          </p>
+          <div class="controls">
+            <button class="play" aria-label="Play A Road Made of Memory">
+              <b
+                ><svg><use href="#go" /></svg
+              ></b>
+              Play film <time datetime="PT3M">03:00</time>
+            </button>
+            <a
+              class="live"
+              href="live/flint.html"
+              aria-label="Watch A Road Made of Memory as real-time WebGL"
+              >Live WebGL <svg><use href="#out" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+    </main>
+    <dialog id="screen" aria-labelledby="film-title">
+      <div class="stage">
+        <div class="band">
+          <h2 id="film-title"></h2>
+          <button class="close" aria-label="Close film">×</button>
+        </div>
+        <video id="movie" playsinline controls preload="none"></video>
+        <div class="foot">
+          <a id="direct" target="_blank" rel="noopener"
+            >Open MP4 <svg><use href="#out" /></svg></a
+          ><a id="alternate"
+            >Live WebGL <svg><use href="#out" /></svg></a
+          ><button id="next">Next film →</button>
+        </div>
+        <p id="warning" hidden>Try the live WebGL version if the film is unavailable.</p>
+      </div>
+    </dialog>
+    <dialog id="notes" aria-labelledby="collection">
+      <div class="page">
+        <div class="band">
+          <span class="method">Forms of Search</span
+          ><button class="close" aria-label="Close notes">×</button>
+        </div>
+        <h2 id="collection">Two Colony Stories</h2>
+        <p>
+          Two animated fables about the decisions a colony makes without a leader. Each runs for three
+          minutes, with English narration and optional subtitles.
+        </p>
+        <h3>The Last Light</h3>
+        <p>
+          In Artificial Bee Colony, a worker can give up a patch after repeated unsuccessful searches
+          and become a scout. Look for the twelve points above the valley. Each one follows a candidate
+          from a recorded search.
+        </p>
+        <h3>A Road Made of Memory</h3>
+        <p>
+          Thirty-six ants have 243 possible routes. A short trip leaves a stronger trail, and older
+          trails fade. Watch what happens when the best-known route closes in the rain.
+        </p>
+        <p class="technical">
+          The films combine Three.js animation, custom GLSL shaders, synthetic narration, original
+          scores and sound design. Play the finished films at 1080p and 48 fps, or use Live WebGL to
+          render each scene on your device.
+        </p>
+      </div>
+    </dialog>
+  </body>
+</html>

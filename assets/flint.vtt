@@ -1,0 +1,139 @@
+WEBVTT
+
+00:03.000 --> 00:04.909
+There was a road through the forest
+
+00:04.944 --> 00:07.649
+that you could walk
+with your eyes closed.
+
+00:07.684 --> 00:10.742
+By morning, half of it would be gone.
+
+00:18.265 --> 00:22.651
+Hours earlier, a worker named
+Flint had left the nest.
+
+00:22.686 --> 00:24.743
+She was the smallest in her line,
+
+00:24.778 --> 00:27.336
+and the first to reach the fork.
+
+00:33.114 --> 00:35.378
+Somewhere beyond the silver mushrooms
+
+00:35.413 --> 00:37.545
+lay a fallen seed.
+
+00:37.580 --> 00:39.212
+Between here and there,
+
+00:39.247 --> 00:43.604
+the forest offered two hundred
+and forty-three ways across.
+
+00:48.130 --> 00:51.456
+Flint could sense only
+the next few steps.
+
+00:51.491 --> 00:53.402
+One path was shorter.
+
+00:53.437 --> 00:55.967
+Another held the faint
+chemical signature
+
+00:56.002 --> 00:58.885
+of a sister who had passed before.
+
+01:04.106 --> 01:06.061
+She took the shorter path.
+
+01:06.185 --> 01:09.599
+Behind her, another
+worker chose differently.
+
+01:09.634 --> 01:11.810
+By nightfall, thirty-six scouts
+
+01:11.845 --> 01:13.933
+had crossed the forest.
+
+01:19.101 --> 01:22.780
+Every completed journey
+left a trace of pheromone.
+
+01:22.815 --> 01:26.053
+The shorter the journey,
+the stronger the trace.
+
+01:26.088 --> 01:29.812
+Each new traveller was
+a little more likely to follow.
+
+01:35.029 --> 01:38.117
+And so, out of hundreds
+of possibilities,
+
+01:38.152 --> 01:40.518
+a single road appeared.
+
+01:40.553 --> 01:42.551
+Then the rain came.
+
+01:48.045 --> 01:50.000
+A branch came down.
+
+01:50.035 --> 01:53.140
+Right across the busiest
+stretch of the road.
+
+01:53.175 --> 01:56.192
+Flint stood where
+the path should have been.
+
+02:03.029 --> 02:05.646
+She could still smell the old way.
+
+02:05.681 --> 02:07.503
+But a few steps to her right,
+
+02:07.538 --> 02:10.950
+one of her sisters had
+found a narrow passage.
+
+02:18.114 --> 02:21.616
+Along the broken road,
+the scent was fading.
+
+02:21.651 --> 02:22.854
+Along the detour,
+
+02:22.889 --> 02:27.230
+every successful crossing made
+the trail a little stronger.
+
+02:32.065 --> 02:34.241
+In Ant Colony Optimization,
+
+02:34.276 --> 02:36.630
+this is called evaporation.
+
+02:36.665 --> 02:39.283
+Without it, yesterday's best answer
+
+02:39.318 --> 02:42.083
+might drown out every new one.
+
+02:45.136 --> 02:47.548
+At dawn, Flint walked home.
+
+02:47.583 --> 02:49.848
+And behind her, a young worker,
+
+02:49.883 --> 02:52.060
+making her very first journey,
+
+02:52.095 --> 02:54.448
+never knew the road had moved.
