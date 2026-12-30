@@ -24,3 +24,25 @@ A storm closes the road Flint knows by scent. The light along the forest floor f
 This repository holds the screening site and the two self-contained players. For local viewing run `python3 -m http.server 8000` in the repository and open [localhost](http://localhost:8000). The preview clips are silent. The page respects reduced motion preferences.
 
 Built with Three.js and custom GLSL. See the [original anthology](https://github.com/gokayfem/forms-of-search), [Shader Skills](https://github.com/gokayfem/shader-skills) and [GLSL Studies](https://github.com/gokayfem/glsl-studies). Third-party code notices accompany the players in `live/`.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026twocolonystories,
+  author       = {Gökay Aydoğan},
+  title        = {{Two Colony Stories}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/two-colony-stories}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/two-colony-stories}
+}
+```
+
+</details>
